@@ -66,6 +66,13 @@ syn match   sshconfigHostKeyAlgo "\<rsa-sha2-\%(256\|512\)-cert-v01@openssh\.com
 syn keyword sshconfigHostKeyAlgoDeprecated ssh-dss
 syn match   sshconfigHostKeyAlgoDeprecated "\<ssh-dss-cert-v01@openssh\.com\>"
 
+" webauthn-sk-ecdsa-sha2-nistp256-cert-v01@openssh.com
+" webauthn-sk-ecdsa-sha2-nistp256@openssh.com
+" webauthn-sk-ecdsa-sha2-nistp256-cert-v01@openssh.com
+" webauthn-sk-ecdsa-sha2-nistp256@openssh.com
+" webauthn-sk-ecdsa-sha2-nistp256-cert-v01@openssh.com
+" webauthn-sk-ecdsa-sha2-nistp256@openssh.com
+
 syn keyword sshconfigPreferredAuth hostbased publickey password gssapi-with-mic
 syn keyword sshconfigPreferredAuth keyboard-interactive
 
