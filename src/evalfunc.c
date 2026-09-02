@@ -2768,6 +2768,8 @@ static const funcentry_T global_functions[] =
     {"hostname",	0, 0, 0,	    NULL,
 			NULL,
 			ret_string,	    f_hostname},
+    {"hypot",		2, 2, FEARG_1,	    arg2_float_or_nr,
+			ret_float,	    f_hypot},
     {"iconv",		3, 3, FEARG_1,	    arg3_string,
 			"string, from, to",
 			ret_string,	    f_iconv},
