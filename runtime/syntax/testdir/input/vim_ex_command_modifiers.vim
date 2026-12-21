@@ -216,10 +216,10 @@ def Vim9Context()
   silent   Copy()
   silent call Copy()
   silent   call Copy()
-  silent Copy 
-  silent   Copy 
-  silent Copy! 
-  silent   Copy! 
+  silent Copy
+  silent   Copy
+  silent Copy!
+  silent   Copy!
   silent Copy = 99
   silent   Copy = 99
   silent g:Copy = 99
@@ -239,10 +239,10 @@ def Vim9Context()
   silent!   Copy()
   silent! call Copy()
   silent!   call Copy()
-  silent! Copy 
-  silent!   Copy 
-  silent! Copy! 
-  silent!   Copy! 
+  silent! Copy
+  silent!   Copy
+  silent! Copy!
+  silent!   Copy!
   silent! Copy = 99
   silent!   Copy = 99
   silent! g:Copy = 99
@@ -262,10 +262,10 @@ def Vim9Context()
   filter pattern   Copy()
   filter pattern call Copy()
   filter pattern   call Copy()
-  filter pattern Copy 
-  filter pattern   Copy 
-  filter pattern Copy! 
-  filter pattern   Copy! 
+  filter pattern Copy
+  filter pattern   Copy
+  filter pattern Copy!
+  filter pattern   Copy!
   filter pattern Copy = 99
   filter pattern   Copy = 99
   filter pattern g:Copy = 99
@@ -285,10 +285,10 @@ def Vim9Context()
   filter /pattern/   Copy()
   filter /pattern/ call Copy()
   filter /pattern/   call Copy()
-  filter /pattern/ Copy 
-  filter /pattern/   Copy 
-  filter /pattern/ Copy! 
-  filter /pattern/   Copy! 
+  filter /pattern/ Copy
+  filter /pattern/   Copy
+  filter /pattern/ Copy!
+  filter /pattern/   Copy!
   filter /pattern/ Copy = 99
   filter /pattern/   Copy = 99
   filter /pattern/ g:Copy = 99
